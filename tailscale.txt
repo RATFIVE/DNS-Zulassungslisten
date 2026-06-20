@@ -1,0 +1,18 @@
+! Title: Tailscale Allowlist
+! Description: AdGuard DNS-Zulassungsliste für www.tailscale.com und zugehörige Dienste
+! Homepage: https://www.tailscale.com
+! Version: 1.0.0
+! Last modified: 2026-06-20
+! Expires: 7 days
+! Syntax: AdGuard / AdGuard Home
+
+! Hauptdomain (deckt www, login, api, controlplane, log, pkgs, derp* etc. ab)
+@@||tailscale.com^
+
+! Tailscale-Netzwerk- und Update-Infrastruktur
+@@||tailscale.io^
+@@||tailscale-cdn.com^
+
+! Notwendige Drittanbieter-Ressourcen für www.tailscale.com
+@@||cdn.cookielaw.org^
+@@||tailscale.imgix.net^
